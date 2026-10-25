@@ -120,9 +120,9 @@ function App()
         </div>
 
         <h1 className="max-w-3xl text-4xl font-bold leading-tight tracking-tight sm:text-5xl md:text-7xl">
-          Long links.
+          Short links.
           <br />
-          <span className="text-emerald-400">Short stories.</span>
+          <span className="text-emerald-400">Long stories.</span>
         </h1>
 
         <p className="mt-6 max-w-xl text-base leading-7 text-[#82958A] md:text-lg">
